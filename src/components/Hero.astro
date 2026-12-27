@@ -1,0 +1,34 @@
+---
+import { site } from '../data/site';
+---
+<section id="inicio" class="hero">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow enter">{site.name} · {site.role}</p>
+      <h1 class="enter" lang="en">{site.headline}</h1>
+      <p class="lead enter">{site.intro}</p>
+      <div class="actions enter">
+        <a class="button" href="#proyectos">Ver proyectos</a>
+        <a class="button button--ghost" href="#contacto">Contactarme</a>
+      </div>
+      <dl class="hero__meta enter">
+        <div><dt>Especialidad</dt><dd>{site.specialty}</dd></div>
+        <div><dt>Filosofía</dt><dd>{site.philosophy}</dd></div>
+      </dl>
+    </div>
+    <div class="hero__art" aria-hidden="true">
+      <span class="shape shape--circle"></span>
+      <span class="shape shape--square"></span>
+      <div class="art-card">
+        <div class="art-card__bar"><span>marca.ai</span><span>100 %</span></div>
+        <div class="art-card__canvas">
+          <strong>Aa</strong>
+          <svg viewBox="0 0 200 80"><path d="M10 60C50 0 110 90 190 20" /><path class="handle" d="M10 60L50 0M190 20L110 90" /><circle cx="10" cy="60" r="4" /><circle cx="50" cy="0" r="4" /><circle cx="110" cy="76" r="4" /><circle cx="190" cy="20" r="4" /></svg>
+        </div>
+        <div class="art-card__swatches"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="art-card__timeline"><b>▶</b><i></i><i></i><i></i></div>
+      </div>
+      <span class="tag-float">✦</span>
+    </div>
+  </div>
+</section>
