@@ -7,7 +7,7 @@ export const site = {
   headline: 'Designing brands that connect with purpose.',
   intro: 'Diseñadora gráfica freelance enfocada en crear identidades visuales, contenido para redes sociales y videos con personalidad.',
   philosophy: 'Primero entender la marca, después darle forma y hacerla reconocible.',
-  description: 'Portafolio de una diseñadora gráfica freelance: branding, redes sociales, edición de video y contacto.',
+  description: 'un Portafolio de una diseñadora gráfica freelance: branding, redes sociales, edición de video y contacto.',
   closing: 'Designed with intention. Shared with passion.',
   email: 'jimenarivas@gmail.com',                          // ej.: 'hola@tudominio.com'
   formEndpoint: '',                   // ej.: 'https://formspree.io/f/abcdwxyz'
